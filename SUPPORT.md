@@ -1,6 +1,6 @@
 # Support and known limitations
 
-The official instance accepts public registrations. The hosted web/PWA release `0.2.0-beta.1`
+The official hosted instance at opendiscord.app is offline and no longer accepts registrations. The web/PWA release `0.2.0-beta.1`
 remains an unreleased candidate. Current work and evidence are recorded in
 [BETA-STABILIZATION-2026-11-01.md](docs/BETA-STABILIZATION-2026-11-01.md);
 [OPEN-BETA-READINESS.md](docs/OPEN-BETA-READINESS.md) retains the historical gate ledger.
@@ -8,13 +8,16 @@ remains an unreleased candidate. Current work and evidence are recorded in
 Support is best effort by the project maintainers, without a response-time or uptime commitment.
 Use [GitHub issues](https://github.com/Livvux/openDiscord/issues) for reproducible product bugs:
 include the released version, browser/OS, steps and sanitized diagnostics. Do not attach credentials,
-session cookies, private conversations or recovery files. For account/privacy/abuse concerns use the
-official instance's published [support and operator contact](https://opendiscord.app/imprint).
+session cookies, private conversations or recovery files.
+
+For account, privacy or abuse concerns on a self-hosted instance, contact that instance's operator
+privately. A replacement private contact for accounts on the former official instance is not
+listed here yet. Do not post account details or personal data in GitHub Issues.
 Report security issues privately through [SECURITY.md](SECURITY.md), not public issues.
 
 Once published, fixes target the latest beta release; there is no promise of backports or a stable
 API/feature set during beta. Self-hosters operate their infrastructure, backups and upgrades.
-Before relying on the service, check the current release notes and hosted-instance status.
+Before relying on a self-hosted instance, check the current release notes and the operator’s status information.
 
 Known acceptance limits:
 

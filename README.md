@@ -2,11 +2,13 @@
 
 # openDiscord
 
-Open-source community platform you can host yourself. *Communities belong to everyone.* The official instance runs at
-[opendiscord.app](https://opendiscord.app); every self-hosted install runs the same release
-and works without it.
+Open-source community platform you can host yourself. *Communities belong to everyone.*
 
-> **Status: public testing; beta candidate in preparation.** Communities with private channels and role permissions, realtime chat with
+**The official hosted instance at opendiscord.app is offline and no longer accepts registrations.**
+[Self-hosting](#self-host) remains available and does not depend on the official instance.
+See [support](SUPPORT.md) for what to do if you have a question.
+
+> **Project status: maintenance mode.** Communities with private channels and role permissions, realtime chat with
 > mentions, unread state, replies, reactions, pins, threads, Markdown, search, images and files, voice and
 > video channels with screen sharing (optional LiveKit), presence, notifications (in-app, desktop, Web Push),
 > blocking, AutoMod, anti-raid controls, bots, webhooks and a public API, community export/import, GDPR
